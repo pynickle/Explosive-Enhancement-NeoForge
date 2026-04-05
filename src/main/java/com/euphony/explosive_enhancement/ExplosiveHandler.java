@@ -55,7 +55,12 @@ public class ExplosiveHandler {
     }
 
     public static ExplosionParticleType determineParticleType(Level world, double x, double y, double z, ParticleOptions particle, ParticleOptions emitterParticle) {
-        //TODO - Wind takes priority over water for now, but water should take priority over wind in the future
+        // Because nothing happens with wind for now, this can be placed above its check
+        if (CONFIG.strictExplosionDetection && !(particle == ParticleTypes.EXPLOSION || particle == ParticleTypes.EXPLOSION_EMITTER)) {
+            return ExplosionParticleType.IGNORE;
+        }
+
+        // TODO - Wind takes priority over water for now, but water should take priority over wind in the future
         if (particlesAreWindGust(particle, emitterParticle)) {
             return ExplosionParticleType.WIND;
         } else if (CONFIG.underwaterExplosions && blockIsInWater(world, x, y, z)) {
@@ -229,9 +234,9 @@ public class ExplosiveHandler {
 
     private static void spawnBubbles(Level world, double x, double y, double z, boolean isImportant) {
         for (int i = 0; i < CONFIG.bubbleAmount; i++) {
-            double velX = world.random.nextIntBetweenInclusive(1, 7) * 0.3 * world.random.nextIntBetweenInclusive(-1, 1);
-            double velY = world.random.nextIntBetweenInclusive(1, 10) * 0.1;
-            double velZ = world.random.nextIntBetweenInclusive(1, 7) * 0.3 * world.random.nextIntBetweenInclusive(-1, 1);
+            double velX = world.getRandom().nextIntBetweenInclusive(1, 7) * 0.3 * world.getRandom().nextIntBetweenInclusive(-1, 1);
+            double velY = world.getRandom().nextIntBetweenInclusive(1, 10) * 0.1;
+            double velZ = world.getRandom().nextIntBetweenInclusive(1, 7) * 0.3 * world.getRandom().nextIntBetweenInclusive(-1, 1);
             addParticle(world, ExplosiveEnhancement.BUBBLE.get(), isImportant, x, y, z, velX, velY, velZ);
         }
     }
