@@ -1,3 +1,19 @@
+## [4.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v3.0.0...v4.0.0) (2026-04-05)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.1
+
+### ✨ Features
+
+* Add strict explosion particle detection config option (synced with 1.4.2) ([f1b074f](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/f1b074fa1719d848ea5ad0d48e430ecc3ce16473))
+
+### 🔧 Miscellaneous Changes
+
+* add missing gradle wrapper ([1887cd0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/1887cd0e1d9762302410d2b9cf86970737340502))
+* fix ([7127896](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/7127896caa25ac8c52a5849627b1cf4c8bdf5490))
+* update deps to 26.1 ([c384623](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/c38462367493a4be4bb1db55a976bf4cfdf936f0))
+
 ## [3.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v2.999.999...v3.0.0) (2025-12-25)
 
 ### ⚠ BREAKING CHANGES
