@@ -1,3 +1,5 @@
+## [5.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v4.0.0...v5.0.0) (2026-07-28)
+
 ## [4.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v3.0.0...v4.0.0) (2026-04-05)
 
 ### ⚠ BREAKING CHANGES
