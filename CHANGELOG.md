@@ -1,3 +1,17 @@
+## [6.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v5.0.0...v6.0.0) (2026-12-10)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.3
+
+### ✨ Features
+
+* port to 26.3 ([99993ed](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/99993ed4fe5ae6022741eda2fc99601c462c03f4))
+
+### 📚 Documentation
+
+* rewrite README and ignore local MCP/agent config ([ee4560e](https://github.com/pynickle/Explosive-Enhancement-NeoForge/commit/ee4560e53aa4f693a56d4579416278461558fdc1))
+
 ## [5.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v4.0.0...v5.0.0) (2026-07-28)
 
 ## [4.0.0](https://github.com/pynickle/Explosive-Enhancement-NeoForge/compare/v3.0.0...v4.0.0) (2026-04-05)
