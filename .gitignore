@@ -119,3 +119,10 @@ runs/
 !gradle-wrapper.jar
 
 node_modules/
+
+/.agents/
+/.codex/
+
+opencode.jsonc
+.mcp.json
+AGENTS.md
